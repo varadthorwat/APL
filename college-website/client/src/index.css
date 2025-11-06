@@ -1,0 +1,24 @@
+/*
+  This is the CSS reset that fixes the full-width layout.
+*/
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; 
+}
+
+body {
+  /* This is the light gray background color for your site */
+  background-color: #f4f7f6;
+}
+
+/* This makes sure all elements use the new sizing rule */
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+}

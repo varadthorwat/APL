@@ -1,0 +1,566 @@
+/* --- Global Styles --- */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  color: #1a237e; /* A nice dark blue, like a college color */
+}
+
+h2 {
+  font-size: 2.5rem;
+  margin-top: 0; /* Updated from 2rem */
+  margin-bottom: 1.5rem;
+  font-weight: 700;
+}
+
+p {
+  color: #333;
+}
+
+/* --- Content Sections (The new wide-page layout) --- */
+.App-content {
+  /* We removed max-width and margin-auto */
+  padding: 4rem 10vw; /* 4rem top/bottom, 10% left/right */
+  background-color: #ffffff;
+  /* We remove the shadow/radius since it's not a "card" anymore */
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid #eee;
+  margin: 2rem 0;
+}
+
+/* --- Navbar Styles --- */
+.navbar {
+  background-color: #1a237e; /* Dark blue background */
+  padding: 1rem 10vw; /* Align padding with new App-content */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  display: flex;
+  gap: 1.5rem;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1.1rem;
+  transition: color 0.2s;
+}
+
+.navbar a:hover {
+  color: #bbdefb; /* Light blue on hover */
+}
+
+/* --- Form Styles (Admin & Login) --- */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1.5rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #fafafa;
+}
+
+form div {
+  display: flex;
+  flex-direction: column;
+}
+
+form label {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #555;
+}
+
+form input[type="text"],
+form input[type="password"] {
+  padding: 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+/* --- Button Styles --- */
+button {
+  padding: 0.8rem 1.2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: white;
+  background-color: #1e88e5; /* Bright blue */
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+button:hover {
+  background-color: #1565c0; /* Darker blue on hover */
+}
+
+button[type="submit"] {
+  background-color: #43a047; /* Green for submit */
+}
+button[type="submit"]:hover {
+  background-color: #2e7d32;
+}
+
+.btn-edit {
+  background-color: #fbc02d; /* Yellow */
+  margin-right: 0.5rem;
+}
+.btn-edit:hover {
+  background-color: #f9a825;
+}
+
+.btn-delete {
+  background-color: #e53935; /* Red */
+}
+.btn-delete:hover {
+  background-color: #c62828;
+}
+
+.btn-logout {
+  background-color: #757575; /* Gray */
+  float: right;
+}
+.btn-logout:hover {
+  background-color: #424242;
+}
+
+
+/* --- List Styles (Courses & Admin) --- */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background-color: #ffffff;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.03);
+}
+
+li h3 {
+  margin-top: 0;
+  color: #1e88e5;
+}
+
+/* --- Hero Section Styles --- */
+.hero-section {
+  min-height: calc(100vh - 4rem); 
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background-image: 
+    linear-gradient(rgba(26, 35, 126, 0.85), rgba(26, 35, 126, 0.85)),
+    url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?q=80&w=2070');
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 2rem;
+  box-sizing: border-box;
+}
+
+.hero-section h1 {
+  color: white;
+  font-size: 3.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.hero-tagline {
+  font-size: 1.5rem;
+  font-weight: 300;
+  color: #bbdefb;
+  margin-bottom: 1.5rem;
+}
+
+.hero-description {
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin: 0 auto 2.5rem auto;
+  color: #f4f7f6; /* Lighter text color */
+}
+
+.cta-button {
+  background-color: #fbc02d; /* Yellow */
+  color: #1a237e; /* Dark blue text */
+  padding: 1rem 2rem;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.cta-button:hover {
+  background-color: #ffffff;
+  color: #1a237e;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* --- Departments Section Enhancements --- */
+.departments-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
+  gap: 2rem;
+  margin-top: 2.5rem;
+}
+
+.department-card {
+  background-color: #ffffff;
+  border: none;
+  padding: 2rem;
+  border-radius: 10px;
+  text-align: center;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.department-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  background-color: #e3f2fd;
+}
+
+.department-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.8rem;
+  color: #1a237e;
+}
+
+.department-card p {
+  color: #555;
+  font-size: 0.95rem;
+}
+
+.department-icon {
+  font-size: 3rem;
+  color: #fbc02d;
+  margin-bottom: 1rem;
+}
+
+/* --- Why Choose Us Section Enhancements --- */
+.features-section {
+  background-color: #f4f7f6; /* Light gray background */
+  /* Padding is handled by the App-content div inside it */
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-top: 2.5rem;
+}
+
+.feature-card {
+  text-align: center;
+  padding: 2rem;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.feature-card h3 {
+  color: #1a237e;
+  font-size: 1.4rem;
+  margin-top: 1rem;
+}
+
+.feature-card p {
+  color: #555;
+  font-size: 0.95rem;
+}
+
+.feature-icon {
+  font-size: 3rem;
+  color: #fbc02d;
+  margin-bottom: 1rem;
+}
+
+/* --- Responsive adjustments --- */
+@media (max-width: 768px) {
+  .App-content {
+    padding: 2rem 5vw; /* Adjust padding for tablets */
+  }
+  h2 {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-section h1 {
+    font-size: 2.5rem;
+  }
+  .hero-tagline {
+    font-size: 1.2rem;
+  }
+  .hero-description {
+    font-size: 0.9rem;
+  }
+  .App-content {
+    padding: 2rem 1rem; /* Adjust padding for small phones */
+  }
+}
+
+/* --- New Department/Course Page Styles --- */
+
+.department-section {
+  background-color: #fdfdfd;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  padding: 2rem;
+  margin-bottom: 2.5rem;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.department-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.department-header .department-icon {
+  font-size: 3rem;
+  color: #1a237e; /* Dark blue icon */
+  margin-top: 0.5rem;
+}
+
+.department-header h3 {
+  margin-top: 0;
+  font-size: 1.8rem;
+}
+
+.department-header p {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.department-section h4 {
+  font-size: 1.3rem;
+  color: #333;
+  border-bottom: 2px solid #fbc02d; /* Yellow underline */
+  padding-bottom: 0.5rem;
+  display: inline-block;
+  margin-top: 1rem;
+}
+
+.course-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 1rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* 2-column list for courses */
+  gap: 0.5rem 1rem;
+}
+
+.course-list-item {
+  background-color: #f4f7f6;
+  padding: 0.8rem 1.2rem;
+  border-radius: 5px;
+  font-weight: 500;
+  border: 1px solid #eee;
+}
+
+/* Responsive: 1 column list on small screens */
+@media (max-width: 768px) {
+  .course-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* --- New About Us Page Styles --- */
+
+/* Simple header for non-home pages */
+.page-header {
+  background-color: #1a237e; /* Theme blue */
+  color: white;
+  padding: 3rem 10vw;
+  text-align: center;
+}
+
+.page-header h1 {
+  color: white;
+  font-size: 3rem;
+  margin: 0;
+}
+.page-header p {
+  color: #bbdefb; /* Light blue */
+  font-size: 1.2rem;
+  margin-top: 0.5rem;
+}
+
+/* Mission & Vision Section */
+.mission-vision-section {
+  background-color: #f4f7f6; /* Light gray background */
+}
+
+.mission-vision-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.icon-large {
+  font-size: 3rem;
+  color: #fbc02d; /* Theme yellow */
+  margin-bottom: 1rem;
+}
+
+.mission-card, .vision-card {
+  background-color: #ffffff;
+  padding: 2.5rem;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+  text-align: center;
+}
+
+/* Director's Message Section */
+.director-message {
+  display: flex;
+  align-items: flex-start;
+  gap: 2rem;
+  background-color: #fdfdfd;
+  padding: 2rem;
+  border-radius: 10px;
+  border: 1px solid #eee;
+}
+
+.director-image {
+  border-radius: 50%;
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border: 5px solid #fbc02d; /* Theme yellow border */
+}
+
+.director-message h3 {
+  margin-top: 0;
+  font-size: 1.8rem;
+}
+
+.director-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #1e88e5; /* Accent blue */
+  margin-top: -1rem;
+  margin-bottom: 1rem;
+}
+
+/* Responsive: Stack on small screens */
+@media (max-width: 992px) {
+  .mission-vision-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .director-message {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+}
+
+/* --- New Contact Page Styles --- */
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* 2-column layout */
+  gap: 3rem;
+}
+
+.contact-details h2,
+.contact-form-container h3 {
+  font-size: 2rem;
+  margin-top: 0;
+}
+
+.contact-info-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.contact-icon {
+  font-size: 1.5rem;
+  color: #1a237e; /* Theme blue */
+  margin-top: 0.3rem;
+}
+
+.contact-info-item strong {
+  font-size: 1.1rem;
+  color: #333;
+}
+
+.contact-info-item p {
+  margin: 0;
+  color: #555;
+}
+
+.map-container {
+  margin-top: 2rem;
+  border-radius: 8px;
+  overflow: hidden; /* To make the border-radius work on the iframe */
+}
+
+/* --- Contact Form Styles --- */
+.contact-form-container {
+  background-color: #fdfdfd;
+  padding: 2.5rem;
+  border-radius: 10px;
+  border: 1px solid #eee;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.contact-form-container form {
+  padding: 0;
+  border: none;
+  background-color: transparent;
+}
+
+.contact-form-container textarea {
+  padding: 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  width: 100%;
+  resize: vertical;
+}
+
+.form-success-message {
+  background-color: #e8f5e9; /* Light green */
+  color: #2e7d32;
+  border: 1px solid #c8e6c9;
+  padding: 1.5rem;
+  border-radius: 8px;
+  text-align: center;
+}
+
+/* Responsive: Stack on small screens */
+@media (max-width: 992px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}
